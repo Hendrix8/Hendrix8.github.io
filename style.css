@@ -71,8 +71,8 @@ nav a:hover { color: var(--text); }
 }
 .links a:hover span { text-decoration-color: var(--text); }
 .links .icon {
-  width: 15px;
-  height: 15px;
+  width: 14px;
+  height: 14px;
   flex-shrink: 0;
   color: var(--muted);
   transition: color 0.15s ease;
